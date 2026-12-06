@@ -1,16 +1,16 @@
 {
   "name": "lidnight",
-  "description": "Lidnight for Claude Code: keep your Mac awake while Claude works, then let it sleep.",
+  "description": "Lidnight for Claude Code (Apple Silicon, macOS 13+): keep your Mac awake lid-closed while Claude works, then let it sleep.",
   "owner": {
     "name": "Dawon Lee",
     "email": "support@dawonlabs.com",
-    "url": "https://lidnight.app/en/"
+    "url": "https://lidnight.app/en/?from=claude-plugin"
   },
   "plugins": [
     {
       "name": "lidnight",
       "source": "./",
-      "description": "Keep your Mac awake while Claude Code works (lid closed, on battery), then let it sleep."
+      "description": "Keep an Apple Silicon MacBook (macOS 13+) awake lid-closed while Claude Code works, then let it sleep. Drives optional Lidnight with plain caffeinate/pmset fallbacks."
     }
   ]
 }

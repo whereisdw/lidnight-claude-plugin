@@ -2,17 +2,20 @@
   "name": "lidnight",
   "displayName": "Lidnight: keep your Mac awake while Claude works",
   "version": "0.1.2",
-  "description": "Keep a MacBook awake (lid closed, even on battery) while Claude Code works, then let it sleep when it's done. Slash commands and a skill that drive the Lidnight menu bar app, with plain caffeinate/pmset fallbacks.",
+  "description": "Keep an Apple Silicon MacBook (macOS 13+) awake lid-closed while Claude Code works, then let it sleep when done. Slash commands and a skill that drive the optional Lidnight menu bar app, with plain caffeinate/pmset fallbacks.",
   "author": {
     "name": "Dawon Lee",
     "email": "support@dawonlabs.com",
-    "url": "https://lidnight.app/en/"
+    "url": "https://lidnight.app/en/?from=claude-plugin"
   },
-  "homepage": "https://lidnight.app/en/",
+  "homepage": "https://lidnight.app/en/?from=claude-plugin",
   "repository": "https://github.com/whereisdw/lidnight-claude-plugin",
   "license": "MIT",
   "keywords": [
+    "claude-code",
+    "codex",
     "macos",
+    "apple-silicon",
     "sleep",
     "caffeinate",
     "lid-closed",
