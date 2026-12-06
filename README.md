@@ -6,7 +6,15 @@ This plugin adds three slash commands and one skill that drive the [Lidnight](ht
 
 ## Install
 
-From a terminal (1-step CLI, Claude Code 2.1.292+):
+1. Install the companion Mac app (Apple Silicon, macOS 13+):
+
+```bash
+brew install whereisdw/tap/lidnight
+```
+
+*(Or download the Apple-notarized DMG at https://lidnight.app/en/?from=claude-plugin. Free with the lid open; closed-lid on battery is Pro with a free trial, no card, plus 100 early-access `$0` 1-Mac keys with code `EARLYFREE`.)*
+
+2. Install this Claude Code plugin from a terminal (1-step CLI, Claude Code 2.1.292+):
 
 ```bash
 claude plugin install lidnight --marketplace whereisdw/lidnight-claude-plugin
@@ -18,8 +26,6 @@ Or inside Claude Code (2-step):
 /plugin marketplace add whereisdw/lidnight-claude-plugin
 /plugin install lidnight@lidnight
 ```
-
-Lidnight itself (Apple Silicon, macOS 13+; free with the lid open, lid closed on battery is Pro with a 14-day trial, no card — early-access `$0` 1-Mac keys on the site): `brew install whereisdw/tap/lidnight` or https://lidnight.app/en/?from=claude-plugin
 
 ## Commands
 
