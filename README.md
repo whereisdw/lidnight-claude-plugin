@@ -6,19 +6,18 @@ This plugin adds three slash commands and one skill that drive the [Lidnight](ht
 
 ## Install
 
-Inside Claude Code (2.1.337+):
-
-```text
-/plugin install whereisdw/lidnight-claude-plugin
-```
-
-Or from a terminal (1-step CLI):
+From a terminal (1-step CLI, Claude Code 2.1.292+):
 
 ```bash
 claude plugin install lidnight --marketplace whereisdw/lidnight-claude-plugin
 ```
 
-Older Claude Code versions: run `/plugin marketplace add whereisdw/lidnight-claude-plugin`, then `/plugin install lidnight@lidnight`.
+Or inside Claude Code (2-step):
+
+```text
+/plugin marketplace add whereisdw/lidnight-claude-plugin
+/plugin install lidnight@lidnight
+```
 
 Lidnight itself (Apple Silicon, macOS 13+; free with the lid open, lid closed on battery is Pro with a 14-day trial, no card — early-access `$0` 1-Mac keys on the site): `brew install whereisdw/tap/lidnight` or https://lidnight.app/en/?from=claude-plugin
 
@@ -44,9 +43,7 @@ The plugin has no hooks, no MCP servers and no network calls of its own, and it 
 
 ## Why
 
-Claude Code 2.1.337+ ships a built-in `Keep awake` plugin (`cc-plugin-keep-awake@builtin`) that blocks lid-open idle sleep while Claude works. What it cannot do is keep a MacBook awake **with the lid closed on battery** (macOS ignores `caffeinate`, and manual `pmset disablesleep` stays on until you remember to undo it), coordinate across **multiple AI agents** (Claude Code, Codex, Kiro, Gemini CLI, Antigravity), or send **phone approval/completion alerts and an away recap**.
-
-When a Mac sleeps mid-response, Claude Code drops the partial reply and later rewrites the whole turn, often with no prompt cache, which burns usage limits. Lidnight watches your agents so the Mac stays awake—lid open or closed on battery—only while work runs, and restores normal sleep once every agent finishes.
+When a Mac sleeps mid-response, Claude Code drops the partial reply and later rewrites the whole turn, often with no prompt cache, which burns usage limits. Closing the lid on battery is worse: macOS ignores `caffeinate`, and `pmset disablesleep` stays on until you remember to undo it. Lidnight watches your AI agents (Claude Code, Codex, Kiro, Gemini CLI, Antigravity) so the Mac stays awake only while work runs, restores normal sleep when it finishes, and optionally adds phone approval alerts and an away recap.
 
 ## See your limits too
 
