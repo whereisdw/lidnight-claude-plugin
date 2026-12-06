@@ -5,6 +5,7 @@
   "description": "Keep a MacBook awake (lid closed, even on battery) while Claude Code works, then let it sleep when it's done. Slash commands and a skill that drive the Lidnight menu bar app, with plain caffeinate/pmset fallbacks.",
   "author": {
     "name": "Dawon Lee",
+    "email": "support@dawonlabs.com",
     "url": "https://lidnight.app/en/"
   },
   "homepage": "https://lidnight.app/en/",

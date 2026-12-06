@@ -21,7 +21,7 @@ Keep your MacBook awake while AI coding agents work, even with the lid closed on
 
 ## Install this Claude Code plugin
 
-This plugin adds three slash commands and one skill that drive the Lidnight menu bar app. If Lidnight isn't installed, they fall back to plain `caffeinate` / `pmset` guidance (nothing is installed or changed without asking).
+This plugin is **macOS-only** (Apple Silicon, macOS 13+, Claude Code CLI / Desktop). It adds three slash commands and one skill that drive the optional Lidnight menu bar app. If Lidnight isn't installed, they fall back to plain `caffeinate` / `pmset` guidance (nothing is installed or changed without asking).
 
 From a terminal (1-step CLI, Claude Code 2.1.292+):
 
@@ -61,5 +61,7 @@ The plugin has no hooks, no MCP servers and no network calls of its own, and it 
 `/lidnight:status` shows Lidnight's view when the app is installed. If you only want your Claude Code and Codex 5-hour and weekly limits in the menu bar, there's a free, open-source companion: [Lidnight Limits](https://github.com/whereisdw/lidnight-limits) (`brew install --cask whereisdw/tap/lidnight-limits`). It reads the official `/usage` and Codex's own session logs; nothing leaves your Mac.
 
 For plain hook scripts without any app (answer `AskUserQuestion` from a hook, Stop notifications, ntfy phone push, caffeinate, leftover processes), see [claude-code-hooks-recipes](https://github.com/whereisdw/claude-code-hooks-recipes).
+
+Support & policies: `support@dawonlabs.com` · [Security](https://lidnight.app/en/security/) · [Privacy Policy](https://dawonlabs.com/en/privacy/)
 
 Disclosure: I build Lidnight. The plugin is MIT licensed and free; Lidnight has a free tier (lid open) and a one-time Pro license ($9.99 for 1 Mac / $14.99 for 3 Macs).

@@ -3,6 +3,7 @@
   "description": "Lidnight for Claude Code: keep your Mac awake while Claude works, then let it sleep.",
   "owner": {
     "name": "Dawon Lee",
+    "email": "support@dawonlabs.com",
     "url": "https://lidnight.app/en/"
   },
   "plugins": [
