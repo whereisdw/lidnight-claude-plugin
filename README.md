@@ -20,6 +20,20 @@ claude plugin install lidnight --marketplace whereisdw/lidnight-claude-plugin
 - Download DMG & details: https://lidnight.app/en/?from=claude-plugin
 - Pro pricing & 3-Mac pack: https://lidnight.app/en/buy/?from=claude-plugin
 
+## Inside Lidnight v1.11.90
+
+| Overnight blocker | What Lidnight does | Visual proof |
+| :--- | :--- | :--- |
+| Lid closed on battery | Keeps agents awake; auto-sleeps 10 min after finish; 10% battery & 42°C/45°C thermal guard | [Card 1](./assets/card-1-lid-closed.png) |
+| Stuck on permission prompt | Flags menu bar/notch; approve over AES-GCM mobile browser `/remote/` (`rm -rf`/`git push`/`sudo` Mac-only) | [Card 2](./assets/card-2-approval-remote.png) |
+| Rate limit or 5xx overload | Opt-in once-per-reset auto-resume + failure phone alert; opt-in Claude Code temporary service error auto-retry | [Card 3](./assets/card-3-limit-resume-retry.png) |
+
+![Lidnight v1.11.90 closed-lid awake menu bar and Power & protection settings](./assets/card-1-lid-closed.png)
+![Lidnight v1.11.90 menu bar approval card and encrypted mobile /remote/ screen](./assets/card-2-approval-remote.png)
+![Lidnight v1.11.90 Settings AI setup Behavior panel for limit-reset resume and service error retry](./assets/card-3-limit-resume-retry.png)
+
+- Full app details & download: [lidnight.app](https://lidnight.app/en/?from=claude-plugin)
+
 ---
 
 ## Install this Claude Code plugin
