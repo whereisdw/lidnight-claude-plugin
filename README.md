@@ -12,7 +12,7 @@ This plugin adds three slash commands and one skill that drive the [Lidnight](ht
 brew install whereisdw/tap/lidnight
 ```
 
-*(Or download the Apple-notarized DMG at https://lidnight.app/en/?from=claude-plugin. Free with the lid open; closed-lid on battery is Pro with a free trial, no card, plus 100 early-access `$0` 1-Mac keys with code `EARLYFREE`.)*
+*(Or download the Apple-notarized DMG at https://lidnight.app/en/?from=claude-plugin. Free with the lid open; closed-lid on battery is Pro with a 14-day or 5 closed-lid runs trial, no card, plus 100 early-access `$0` 1-Mac 1.x keys with code `EARLYFREE`.)*
 
 2. Install this Claude Code plugin from a terminal (1-step CLI, Claude Code 2.1.292+):
 
