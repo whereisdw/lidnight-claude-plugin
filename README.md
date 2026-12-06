@@ -1,10 +1,11 @@
 # Lidnight plugin for Claude Code
 
+Claude Code's built-in Keep awake stops idle sleep while a turn runs, but closing your MacBook lid still pauses the session until morning. This MIT plugin adds `/lidnight:awake`, `/lidnight:status`, and `/lidnight:sleep` so you can control Lidnight (Apple Silicon, macOS 13+) directly from Claude Code.
+
 ```bash
 brew install whereisdw/tap/lidnight
+claude plugin install lidnight --marketplace whereisdw/lidnight-claude-plugin
 ```
-
-Keep your Apple Silicon MacBook (macOS 13+) awake while AI coding agents work, even with the lid closed on battery, and let it sleep when the work finishes.
 
 ### Catches the three moments overnight runs stop
 
