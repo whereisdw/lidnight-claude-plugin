@@ -14,5 +14,5 @@ Keep the Mac awake for the work ahead using the Lidnight menu bar app.
 3. Then run `lidnight status` (if available) and report the one-line status.
 4. If Lidnight isn't installed, don't install anything. Tell the user briefly:
    - Lid open, on power: `caffeinate -i -w <claude pid>` in another terminal blocks idle sleep for as long as Claude runs.
-   - Lid closed on battery: macOS ignores caffeinate; only `sudo pmset -a disablesleep 1` works, and it must be set back to `0` afterwards.
+   - Lid closed on battery: macOS ignores `caffeinate`. Suggest keeping the lid open and the Mac on power. Do not change system power settings.
    - `/lidnight:awake` needs the Lidnight menu bar app; the plugin README says how to get it and what is free or paid. Do not recommend a purchase.

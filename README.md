@@ -35,7 +35,7 @@ claude plugin install lidnight --marketplace whereisdw/lidnight-claude-plugin
 
 ## Install this Claude Code plugin
 
-This plugin is **macOS-only** (Apple Silicon, macOS 13+, Claude Code CLI / Desktop). It adds three slash commands and one skill that drive the optional Lidnight menu bar app. If Lidnight isn't installed, they fall back to plain `caffeinate` / `pmset` guidance (nothing is installed or changed without asking).
+This plugin is **macOS-only** (Apple Silicon, macOS 13+, Claude Code CLI / Desktop). It adds three slash commands and one skill that drive the optional Lidnight menu bar app. If Lidnight isn't installed, they fall back to plain `caffeinate` / `pmset` guidance (nothing is installed or changed).
 
 From a terminal (1-step CLI, Claude Code 2.1.292+):
 
@@ -68,7 +68,7 @@ Everything happens locally, only when you use a command or the skill applies:
 - `open -g "lidnight://..."`: the app's URL scheme, used when the CLI isn't on your PATH
 - `pmset -g` / `pmset -g assertions`: read-only checks of the current sleep state when Lidnight isn't installed
 
-The plugin has no hooks, no MCP servers and no network calls of its own, and it never runs `sudo` or changes power settings without asking you first.
+The plugin has no hooks, no MCP servers and no network calls of its own, and it never runs `sudo`, changes system power settings, or installs anything.
 
 ## See your limits too
 
