@@ -1,6 +1,5 @@
 ---
 description: Show whether Lidnight is keeping this Mac awake, and check its health
-allowed-tools: Bash(lidnight *), Bash(pmset -g*)
 ---
 
 Run `lidnight status`. If the user asked for details or something looks wrong, also run `lidnight doctor` and summarize only the rows that are not OK.

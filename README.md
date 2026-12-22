@@ -15,22 +15,19 @@ claude plugin install lidnight --marketplace whereisdw/lidnight-claude-plugin
 
 **Also in the same menu bar app:** live session status, 5-hour/weekly usage limits, a wake-up recap, and Mac CPU, memory, battery temperature, network, and temperature-based SMC fan control.
 
-**Free vs. Pro, trial & pricing (Apple Silicon, macOS 13+; Intel Macs are not supported; closed-source, Apple-notarized DMG):** Open-lid keep-awake, session monitoring, and limit tracking are **free** (no admin password, no account). **Pro** adds closed-lid battery mode, phone alerts/approvals, opt-in limit-reset auto-resume, opt-in Claude Code error auto-retry, and SMC fan control (asks for an admin password once to install a removable privileged helper). Pro is a one-time license of **$9.99** (1 Mac) or **$14.99** (3 Macs, $5.00/Mac) with 1.x updates and a **14-day full refund**. Every download includes a **14 days or 5 closed-lid runs (10+ min)** Pro trial, no payment card required.
+**Free vs. Pro, trial & pricing (Apple Silicon, macOS 13+; Intel Macs are not supported; closed-source, Apple-notarized DMG):** Open-lid keep-awake, session monitoring, and limit tracking are **free** (no admin password, no account). **Pro** adds closed-lid battery mode, phone alerts/approvals, opt-in limit-reset auto-resume, opt-in Claude Code error auto-retry, and SMC fan control (asks for an admin password once to install a removable privileged helper). Pro is a one-time license of **$9.99** (1 Mac) or **$14.99** (3 Macs, $5.00/Mac) with 1.x updates and a **14-day full refund**. Every download includes a **7 days or 5 closed-lid runs** Pro trial, no payment card required.
 
 - Download DMG & details: https://lidnight.app/en/?from=claude-plugin
 - Pro pricing & 3-Mac pack: https://lidnight.app/en/buy/?from=claude-plugin
 
-## Inside Lidnight v1.11.90
+## Inside Lidnight
 
-| Overnight blocker | What Lidnight does | Visual proof |
-| :--- | :--- | :--- |
-| Lid closed on battery | Keeps agents awake; auto-sleeps 10 min after finish; 10% battery & 42°C/45°C thermal guard | [Card 1](./assets/card-1-lid-closed.png) |
-| Stuck on permission prompt | Flags menu bar/notch; approve over AES-GCM mobile browser `/remote/` (`rm -rf`/`git push`/`sudo` Mac-only) | [Card 2](./assets/card-2-approval-remote.png) |
-| Rate limit or 5xx overload | Opt-in once-per-reset auto-resume + failure phone alert; opt-in Claude Code temporary service error auto-retry | [Card 3](./assets/card-3-limit-resume-retry.png) |
+| Overnight blocker | What Lidnight does |
+| :--- | :--- |
+| Lid closed on battery | Keeps agents awake; auto-sleeps 10 min after finish; 10% battery & 42°C/45°C thermal guard |
+| Stuck on permission prompt | Flags menu bar/notch; approve over AES-GCM mobile browser `/remote/` (`rm -rf`/`git push`/`sudo` Mac-only) |
+| Rate limit or 5xx overload | Opt-in once-per-reset auto-resume + failure phone alert; opt-in Claude Code temporary service error auto-retry |
 
-![Lidnight v1.11.90 closed-lid awake menu bar and Power & protection settings](./assets/card-1-lid-closed.png)
-![Lidnight v1.11.90 menu bar approval card and encrypted mobile /remote/ screen](./assets/card-2-approval-remote.png)
-![Lidnight v1.11.90 Settings AI setup Behavior panel for limit-reset resume and service error retry](./assets/card-3-limit-resume-retry.png)
 
 - Full app details & download: [lidnight.app](https://lidnight.app/en/?from=claude-plugin)
 
