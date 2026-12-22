@@ -1,7 +1,7 @@
 {
   "name": "lidnight",
   "displayName": "Lidnight: keep your Mac awake while Claude works",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Keep an Apple Silicon MacBook (macOS 13+) awake lid-closed while Claude Code works, then let it sleep when done. Slash commands and a skill that drive the optional Lidnight menu bar app, with plain caffeinate/pmset fallbacks.",
   "author": {
     "name": "Dawon Lee",

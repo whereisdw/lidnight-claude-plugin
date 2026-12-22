@@ -78,4 +78,4 @@ For plain hook scripts without any app (answer `AskUserQuestion` from a hook, St
 
 Support & policies: `support@dawonlabs.com` · [Security](https://lidnight.app/en/security/?from=claude-plugin) · [Privacy Policy](https://dawonlabs.com/en/privacy/)
 
-Disclosure: I build Lidnight. The plugin is MIT licensed and free; Lidnight has a free tier (lid open) and a one-time Pro license ($9.99 for 1 Mac / $14.99 for 3 Macs).
+Disclosure: I build Lidnight. When the app isn't installed, `/lidnight:awake` may say that the command needs the Lidnight app, which has a free tier and a paid Pro plan. The plugin adds no other promotion to Claude's answers. The plugin is MIT licensed and free; Lidnight has a free tier (lid open) and a one-time Pro license ($9.99 for 1 Mac / $14.99 for 3 Macs).
